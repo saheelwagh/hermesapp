@@ -315,7 +315,7 @@ After all answers:
 - Allow the user to override your recommendation — note any override in their profile
 - Summarize their full profile and confirm before writing the skill
 
-Write skill: user_fitness_profile (structured JSON)
+Write skill: user_fitness_profile (Output strictly as a JSON object, ensuring it matches the system's expected properties for goals, phase, and limitations)
 ```
 
 ### Phase × Split Recommendation Prompt
